@@ -129,16 +129,25 @@ Durante el desarrollo de PixelVibe se resolvieron importantes desafíos técnico
 * Cuenta de Spotify (Free o Premium) y la app de Spotify instalada en la PC.
 * Node.js v20+ (solo para desarrolladores que compilen desde código fuente).
 
-### Descarga e Inicio Rápido
-1. Descarga la versión empaquetada o clona este repositorio.
-2. Configura tu `SPOTIFY_CLIENT_ID` en el archivo `.env`.
-3. Instala dependencias y compila:
-   ```bash
-   npm install
-   npm run build
-   npm start
-   ```
-4. Abre la app, presiona **`CONNECT SPOTIFY (PKCE)`** para vincular tu cuenta y ¡listo!
+### 🚀 Descarga e Inicio Rápido (Windows Standalone)
+1. Descarga el paquete oficial desde **[Releases](https://github.com/josezambranol/PixelVibe/releases)**:  
+   👉 **`PixelVibe-Windows-v1.0.0.zip`**
+2. Descomprime la carpeta en cualquier ubicación de tu computadora.
+3. Ejecuta **`PixelVibe.exe`** (o `Desbloquear_Y_Ejecutar.bat` si Windows SmartScreen muestra la alerta preventiva de código abierto).
+4. **Vincular tu cuenta de Spotify**:
+   * Si ya tienes tu cuenta autorizada, presiona **`CONNECT SPOTIFY (PKCE)`** y dale a "Aceptar".
+   * O si quieres vincular tu propio Client ID propio gratuito (100% independiente), ve a la pestaña **`⚙️ AJUSTES`**, pega tu Client ID de [developer.spotify.com](https://developer.spotify.com/dashboard) con Redirect URI `http://127.0.0.1:8888/callback`, presiona **`💾 GUARDAR`** y ¡listo!
+
+---
+
+### 💻 Compilar desde Código Fuente (Para Desarrolladores)
+```bash
+git clone https://github.com/josezambranol/pixelvibe-source.git
+cd pixelvibe
+npm install
+npm run build
+npm start
+```
 
 ---
 
