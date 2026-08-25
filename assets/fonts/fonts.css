@@ -1,0 +1,7 @@
+/* Font declarations with Google Fonts CDN and pixel font fallback */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap');
+
+:root {
+  --font-title: 'Press Start 2P', 'Courier New', monospace;
+  --font-body: 'Silkscreen', 'Lucida Console', monospace;
+}

@@ -1,0 +1,41 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Build outputs
+dist/
+build/
+out/
+
+# Environment variables & secrets (NEVER commit tokens or local credentials)
+.env
+.env.local
+.env.*.local
+*.enc.json
+*.enc
+auth.enc
+
+# Debug & Local logs
+*.log
+debug_startup.log
+output.log
+error.log
+electron_out.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Electron user data during local tests
+userData/
+

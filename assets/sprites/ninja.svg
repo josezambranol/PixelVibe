@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" shape-rendering="crispEdges">
+  <!-- 8-Bit Pixel Art Ninja Character Base -->
+  <defs>
+    <!-- Purple palette -->
+    <style>
+      .c-dark { fill: #1e0826; }
+      .c-suit { fill: #4a1259; }
+      .c-suit-light { fill: #7a1e4a; }
+      .c-pink { fill: #ff6fa5; }
+      .c-pink-light { fill: #ffd6ec; }
+      .c-red { fill: #c92f45; }
+      .c-skin { fill: #ffd6ec; }
+      .c-white { fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- Ninja Shadow -->
+  <ellipse cx="32" cy="58" rx="18" ry="4" fill="#0c0210" opacity="0.6" />
+
+  <!-- Ninja Head & Hood -->
+  <rect x="20" y="12" width="24" height="20" class="c-suit" />
+  <rect x="18" y="16" width="28" height="14" class="c-suit" />
+  <rect x="22" y="10" width="20" height="4" class="c-suit" />
+
+  <!-- Pink Headband -->
+  <rect x="18" y="16" width="28" height="4" class="c-pink" />
+  <rect x="16" y="18" width="4" height="8" class="c-red" />
+  <rect x="12" y="22" width="4" height="8" class="c-pink" />
+
+  <!-- Eye Mask Cutout & Eyes -->
+  <rect x="22" y="20" width="20" height="6" class="c-dark" />
+  <!-- Left Eye -->
+  <rect x="24" y="22" width="4" height="4" class="c-white" />
+  <rect x="26" y="22" width="2" height="4" class="c-pink" />
+  <!-- Right Eye -->
+  <rect x="36" y="22" width="4" height="4" class="c-white" />
+  <rect x="38" y="22" width="2" height="4" class="c-pink" />
+
+  <!-- Ninja Body & Belt -->
+  <rect x="22" y="32" width="20" height="14" class="c-suit" />
+  <rect x="20" y="34" width="24" height="10" class="c-suit-light" />
+  <!-- Pink Belt -->
+  <rect x="20" y="42" width="24" height="4" class="c-pink" />
+  <rect x="30" y="42" width="4" height="6" class="c-red" />
+
+  <!-- Arms -->
+  <rect x="14" y="34" width="6" height="10" class="c-suit" />
+  <rect x="44" y="34" width="6" height="10" class="c-suit" />
+  <!-- Hands -->
+  <rect x="14" y="44" width="6" height="4" class="c-skin" />
+  <rect x="44" y="44" width="6" height="4" class="c-skin" />
+
+  <!-- Legs & Boots -->
+  <rect x="22" y="46" width="8" height="8" class="c-suit" />
+  <rect x="34" y="46" width="8" height="8" class="c-suit" />
+  <rect x="20" y="54" width="10" height="4" class="c-dark" />
+  <rect x="34" y="54" width="10" height="4" class="c-dark" />
+</svg>
