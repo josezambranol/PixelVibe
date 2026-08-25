@@ -129,14 +129,29 @@ Durante el desarrollo de PixelVibe se resolvieron importantes desafíos técnico
 * Cuenta de Spotify (Free o Premium) y la app de Spotify instalada en la PC.
 * Node.js v20+ (solo para desarrolladores que compilen desde código fuente).
 
-### 🚀 Descarga e Inicio Rápido (Windows Standalone)
-1. Descarga el paquete oficial desde **[Releases](https://github.com/josezambranol/PixelVibe/releases)**:  
-   👉 **`PixelVibe-Windows-v1.0.0.zip`**
-2. Descomprime la carpeta en cualquier ubicación de tu computadora.
-3. Ejecuta **`PixelVibe.exe`** (o `Desbloquear_Y_Ejecutar.bat` si Windows SmartScreen muestra la alerta preventiva de código abierto).
-4. **Vincular tu cuenta de Spotify**:
-   * Si ya tienes tu cuenta autorizada, presiona **`CONNECT SPOTIFY (PKCE)`** y dale a "Aceptar".
-   * O si quieres vincular tu propio Client ID propio gratuito (100% independiente), ve a la pestaña **`⚙️ AJUSTES`**, pega tu Client ID de [developer.spotify.com](https://developer.spotify.com/dashboard) con Redirect URI `http://127.0.0.1:8888/callback`, presiona **`💾 GUARDAR`** y ¡listo!
+### 🚀 Guía de Instalación y Uso Paso a Paso (Para Usuarios)
+
+#### 1. Descarga la Aplicación
+1. Ve a la sección de **[Releases Oficiales](https://github.com/josezambranol/PixelVibe/releases)**.
+2. Descarga el archivo comprimido **`PixelVibe-Windows-v1.0.0.zip`**.
+3. Haz clic derecho sobre el archivo descargado y selecciona **Extraer todo**.
+
+#### 2. Cómo Abrir la Aplicación en Windows
+* **Opción A (Recomendada)**: Haz doble clic en **`Desbloquear_Y_Ejecutar.bat`** (este archivo retira automáticamente el filtro preventivo de Windows SmartScreen y abre la app).
+* **Opción B**: Haz doble clic en **`PixelVibe.exe`**. Si Windows muestra la pantalla azul preventiva de SmartScreen:
+  1. Haz clic en **Más información** (*More info*).
+  2. Presiona **Ejecutar de todas formas** (*Run anyway*).
+
+#### 3. Cómo Conectar tu Cuenta de Spotify
+1. Abre tu aplicación normal de Spotify en tu PC y pon a sonar cualquier canción.
+2. En PixelVibe, presiona el botón rosa **`CONNECT SPOTIFY (PKCE)`**.
+3. Se abrirá automáticamente la ventana oficial de Spotify en tu navegador:
+   * Si eres el creador o estás en la lista de desarrollo, haz clic en **`Aceptar`** y se vinculará de inmediato.
+   * Si deseas usar tu propia app de desarrollo de Spotify gratuita en 1 minuto:
+     1. Entra a [Spotify Developer Dashboard](https://developer.spotify.com/dashboard).
+     2. Haz clic en **Create App** (Nombre: *PixelVibe* | Redirect URI: `http://127.0.0.1:8888/callback` | APIs: *Web API*).
+     3. Abre el archivo `.env` en la carpeta de la app y coloca tu `SPOTIFY_CLIENT_ID=tu_client_id_aqui`.
+4. ¡Listo! Verás el indicador verde **`SPOTIFY SYNCED`**, la cola de reproducción en tiempo real, las letras de karaoke y tu personaje bailando en pantalla.
 
 ---
 
