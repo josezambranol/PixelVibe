@@ -18,6 +18,7 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/
   - Guardado rápido de favoritos en Spotify desde el dock inferior, cuadrícula de playlists en Explorar y selector emergente de dispositivos para transferir la reproducción.
 
 ### 🐛 Verificación del Ecualizador y Mejoras Aplicadas (Verified & Fixed)
+- **Corrección crítica de arranque IPC (`main.ts`):** Eliminado un registro duplicado interno de canales IPC que bloqueaba botones, polling y controles tras la inicialización, garantizando el registro completo antes de abrir las ventanas principales y de Companion.
 - **Auditoría del ecualizador previo (`v3.0`):** Se comprobó que los sliders anteriores operaban únicamente de forma visual. Dado que Windows/Chromium no permite interceptar acústicamente procesos externos como `Spotify.exe` sin un driver APO, `v3.1.0` implementa DSP real interno + Loopback FFT real de Windows + puente Equalizer APO con insignia transparente de estado activo (`🎛️ DSP INTERNO + FFT` vs `🟢 APO SYSTEM-WIDE`).
 - **Permisos OAuth ampliados:** Soporte de lectura/escritura de biblioteca, playlists y tops de Spotify tras reconexión.
 
