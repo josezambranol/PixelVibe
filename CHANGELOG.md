@@ -4,6 +4,15 @@ Todos los cambios notables, nuevas características, correcciones de errores y m
 
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
+## [3.2.0] - 2026-12-07
+
+### 🎨 Rediseño "Cartridge Deck 8/16-Bit" & Reorganización Anti-Aglomeración
+- **Ranura Física de Cartucho (`SLOT-A`) y Chasis Hardware 3D:** Carátula `1:1` completa sin recortes (`172×172`), pines dorados PCB, LED `● LIVE`, chasis con bisel escalonado y escenario CRT empotrado.
+- **Pantalla Despejada:** Selector compacto `[⚡ AUTO ▾]` y botón `🔠 FUENTE` en barra superior, cabecera única sin barra duplicada en Letras, `❤️` junto al título y **Ajustes dividido en 3 sub-pestañas**.
+- **Nuevas Funciones:** **Modo Focus (`⛶ FOCUS` / `[F]`)** para karaoke a pantalla completa y **Volumen Rápido (`🔊`)** emergente directo en el dock inferior.
+
+---
+
 ## [3.1.2] - 2026-12-07
 
 ### 🐛 Auditoría de Coherencia Funcional y Correcciones (Fixed)
