@@ -4,6 +4,14 @@ Todos los cambios notables, nuevas características, correcciones de errores y m
 
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
+## [3.3.1] - 2026-12-07
+
+### ⚡ Optimización de Rendimiento y Consumo
+- **Bucles `requestAnimationFrame` bajo demanda:** EQ (`#eq-canvas`), arena DDR, partículas de clima y sondeo de mando USB/Bluetooth dejan de correr a 60 FPS cuando están ocultos, inactivos o la ventana está minimizada.
+- **Karaoke `O(log n)` & Caché DOM:** Búsqueda binaria de versos, caché en memoria de `.lyric-line`, pausa automática del ticker cuando no está reproduciendo y mutación selectiva en reloj/barra de progreso.
+
+---
+
 ## [3.3.0] - 2026-12-07
 
 ### 🎨 Rediseño Stitch Hardware Console System
