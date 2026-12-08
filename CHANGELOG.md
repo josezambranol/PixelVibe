@@ -4,6 +4,25 @@ Todos los cambios notables, nuevas características, correcciones de errores y m
 
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
+## [3.1.0] - 2026-12-07
+
+### 🚀 Nuevas Características (Added)
+- **Sound Engine DSP de 6 Bandas (Inspiración funcional original + Equalizer APO Bridge)**:
+  - Cadena paramétrica Web Audio de 6 bandas (`60Hz`, `170Hz`, `400Hz`, `1kHz`, `3.5kHz`, `12kHz`), `Bass Boost`, `Clarity`, compresor/limitador dinámico (`Dynamic Boost`), bypass instantáneo y bucle de audición chiptune 8-bit integrado (`🔊 PROBAR DSP`).
+  - Captura FFT real del audio del sistema Windows (`🎧 FFT WINDOWS`) conectada al espectrómetro retro sin retorno acústico (*zero echo*).
+  - Puente automático con **Equalizer APO** (`pixelvibe_eq.txt` + preamp de seguridad) para ecualización global sobre Spotify y Windows cuando Equalizer APO está instalado en el sistema.
+- **Hub de Estadísticas "Pixel Wrapped 8-Bit" (`📊 STATS`)**:
+  - Estadísticas locales continuas multi-servicio: minutos hoy, acumulado total, reproducciones, racha diaria, gráfica de barras por hora (24h) y rankings Top Pistas / Top Artistas en Spotify, YouTube Music, Deezer y Sistema.
+  - Estadísticas oficiales de Spotify Wrapped (`4 SEM`, `6 MESES`, `HISTÓRICO`) más las últimas 30 reproducciones.
+- **Likes (`❤️`), Playlists y Dispositivos Spotify Connect (`📱`)**:
+  - Guardado rápido de favoritos en Spotify desde el dock inferior, cuadrícula de playlists en Explorar y selector emergente de dispositivos para transferir la reproducción.
+
+### 🐛 Verificación del Ecualizador y Mejoras Aplicadas (Verified & Fixed)
+- **Auditoría del ecualizador previo (`v3.0`):** Se comprobó que los sliders anteriores operaban únicamente de forma visual. Dado que Windows/Chromium no permite interceptar acústicamente procesos externos como `Spotify.exe` sin un driver APO, `v3.1.0` implementa DSP real interno + Loopback FFT real de Windows + puente Equalizer APO con insignia transparente de estado activo (`🎛️ DSP INTERNO + FFT` vs `🟢 APO SYSTEM-WIDE`).
+- **Permisos OAuth ampliados:** Soporte de lectura/escritura de biblioteca, playlists y tops de Spotify tras reconexión.
+
+---
+
 ## [3.0.0] - 2026-12-07
 
 ### 🚀 Nuevas Características y Rediseño 8-Bit (Added)
