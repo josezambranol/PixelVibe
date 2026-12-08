@@ -4,6 +4,16 @@ Todos los cambios notables, nuevas características, correcciones de errores y m
 
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
+## [3.1.2] - 2026-12-07
+
+### 🐛 Auditoría de Coherencia Funcional y Correcciones (Fixed)
+- **Prioridad inteligente en Modo Auto (`music-manager.ts`):** Evita que una pista pausada de Spotify interrumpa la reproducción activa en YouTube Music, Deezer o SMTC.
+- **Sincronización de botón `❤️` al iniciar:** Recalcula visibilidad y estado guardado en `syncLikeButtonForCurrentTrack()` al completarse la autenticación inicial.
+- **Espectrómetro DSP fiel y `↺ RESET` limpio:** El modo `[SÍNTESIS]` interpola las 6 bandas (`60Hz`–`12kHz`), respeta `⚡ DSP: OFF` / `FLAT` y `RESET` ya no altera el volumen de Spotify.
+- **Guardado seguro al salir (`flushSync`):** Garantiza que las últimas reproducciones de Stats queden persistidas antes de cerrar la app.
+
+---
+
 ## [3.1.1] - 2026-12-07
 
 ### 🐛 Corregido y Mejorado (Fixed & Improved)
