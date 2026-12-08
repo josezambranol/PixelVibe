@@ -4,6 +4,15 @@ Todos los cambios notables, nuevas características, correcciones de errores y m
 
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
+## [3.1.1] - 2026-12-07
+
+### 🐛 Corregido y Mejorado (Fixed & Improved)
+- **Fondo dinámico fiel a la portada (`theme-engine.ts` + `renderer.ts`):** Eliminado el giro de tono que convertía portadas verde neón o doradas en fondos morados; activado el modo dinámico por defecto.
+- **Contraste adaptativo en botones activos:** Texto oscuro legible automático sobre botones activos cuando la portada genera acentos brillantes (`AUTO-SCROLL: ON`), y variables `STATS`/`DSP` sincronizadas con el tema.
+- **Caché de cuenta, permisos (`scope`) y Likes locales:** `auth.enc` guarda y preserva los permisos OAuth cifrados sin requerir reinicios, ofrece botón directo **🔄 AUTORIZAR LIKES / STATS** si proviene de `v3.0`, y persiste corazones `❤️` al instante en `pixelvibe_likes.json`.
+
+---
+
 ## [3.1.0] - 2026-12-07
 
 ### 🚀 Nuevas Características (Added)
