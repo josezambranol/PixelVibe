@@ -4,6 +4,15 @@ Todos los cambios notables, nuevas características, correcciones de errores y m
 
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
+## [3.3.0] - 2026-12-07
+
+### 🎨 Rediseño Stitch Hardware Console System
+- **Chasis y Biseles Físicos (`hw-panel`, `hw-switch`, `hw-key-lime`):** Textura micro-cepillada (`.chassis-texture`), bordes biselados en 3D con sombras sólidas de pixel e interruptores táctiles animados con las variables dinámicas de la carátula.
+- **Cartucho `SLOT-A` Mejorado:** Relieve superior de agarre e interfaz inferior de 16 pines metálicos dorados (`.pcb-pin`).
+- **Pozo CRT Empotrado & Iconografía SVG `crispEdges`:** Monitor CRT hundido con scanlines, barra activa de karaoke con brillo LED, cursor parpadeante `▸` en barra lateral e iconos SVG pixel-art nítidos en barra de título, navegación y dock inferior.
+
+---
+
 ## [3.2.0] - 2026-12-07
 
 ### 🎨 Rediseño "Cartridge Deck 8/16-Bit" & Reorganización Anti-Aglomeración
