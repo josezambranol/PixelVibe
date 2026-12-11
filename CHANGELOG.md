@@ -4,6 +4,21 @@ Todos los cambios notables, nuevas características, correcciones de errores y m
 
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y este proyecto se adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
+## [3.4.0] - 2026-12-11
+
+### 🎨 Rediseño Completo Stitch Hardware Console & Cohesión Visual
+- **Barra de Progreso Física LED de 16 Segmentos:** Indicador táctil de 16 celdas LED con cabezal ámbar en reproducción, timestamps tabulares (`VT323`) y salto/arrastre continuo en una sola fila limpia.
+- **Bahía `SLOT-A` Optimizada & Cohesión Cromática Dinámica:** Las 8 pestañas quedan visibles sin scroll lateral a `740px`, el espectrómetro DSP de 20 barras, las tarjetas secundarias y la burbuja del Companion adoptan fielmente la paleta dinámica de la carátula, y se preservan todos los iconos SVG pixel-art (`Repeat-1`, maximizar, `MINI`, cuentas).
+- **Canales CRT Dinámicos (`[CH-01]` → `[CH-08]`) y Ajustes Unificados:** Etiqueta de canal contextual por vista y 3 paneles consolidados en Ajustes (`Tema & Fuentes`, `Companion & CRT`, `Sistema & RPG`).
+
+### 🐛 Corrección de Errores y Mejoras
+- **Búsqueda en Spotify Paginada:** Consultas paralelas paginadas con deduplicación para máxima compatibilidad con Spotify API.
+- **Aislamiento de Teclado en Ritmo DDR y Modo Cine:** Pulsar `[F]` o flechas dentro de Ritmo DDR ya no dispara Modo Focus, ni adelanta la pista ±10 s, ni modifica el volumen.
+- **Memoria de Mute (`[M]`), Volumen Multi-Fuente y Sleep Timer:** `[M]` recuerda tu nivel previo antes de silenciar, las flechas `↑/↓` controlan volumen de PC cuando la fuente no es Spotify y el Sleep Timer restaura tu volumen tras pausar la música.
+- **Estabilidad y Seguridad Windows:** Redimensionado limpio de **Mini Mode** incluso desde ventana maximizada, ahorro de sondeo en bandeja, validación estricta de enlaces externos y cierre limpio de procesos en segundo plano.
+
+---
+
 ## [3.3.1] - 2026-12-07
 
 ### ⚡ Optimización de Rendimiento y Consumo
