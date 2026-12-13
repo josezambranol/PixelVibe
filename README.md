@@ -7,6 +7,7 @@
 
 **Consola musical de escritorio retro 8/16-bit para Windows** con acabado físico **Hardware Music Console**: chasis texturizado con biseles escalonados de 3 px, ranura de cartucho `SLOT-A` con 16 pines dorados PCB, pozo CRT hundido, iconografía SVG *pixel-art* (`crispEdges`), conexión en 1 clic a **Spotify**, **YouTube Music**, **Deezer** y **detección automática del sistema (SMTC)**, **Sound Engine DSP de 6 bandas** con captura FFT real de Windows y puente Equalizer APO, estadísticas **Pixel Wrapped 8-Bit**, **4 packs de fuentes pixel**, paleta dinámica fiel a la portada y *Companion* animado.
 
+> 🌐 **Landing Interactiva:** **[josezambranol.github.io/PixelVibe](https://josezambranol.github.io/PixelVibe/)**  
 > 📦 **Descarga Directa (Solo Instalador Oficial):** Ve a **[Releases `v3.4.0`](https://github.com/josezambranol/PixelVibe/releases/tag/v3.4.0)** para descargar **`PixelVibe Setup 3.4.0.exe`** (instalador completo con acceso directo) o **`PixelVibe 3.4.0.exe`** (versión portable). El código fuente se mantiene privado.
 
 ---
